@@ -46,17 +46,6 @@ The design was synthesized and deployed to an **FPGA** board, with a full RTL sc
 
 ---
 
-## **Project Files**
-
-| File | Description |
-|------|-------------|
-| `src/` | VHDL source files for all processor components |
-| `RTL_schematic.png` | Register Transfer Level schematic of the full datapath |
-| `test_env.bit` | Compiled FPGA bitstream for hardware deployment |
-| `MIPS32 data execution.docx` | Documentation of instruction execution flow |
-
----
-
 ## **Learning Objectives**
 
 This project was created to deepen understanding of:
